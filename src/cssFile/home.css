@@ -1,0 +1,39 @@
+.home-container{
+    width: 100%;
+    min-height:100vh;
+    display: flex;
+    flex-direction: row;
+    /* border: 1px solid black; */
+}
+
+.main-container{
+    width: calc(100% - 350px);
+    min-height: 100vh;
+    display: flex;
+    /* border: 3px solid rgb(201, 34, 137); */
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media (max-width: 360px) {
+  .home-container {
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .main-container {
+    width: 360px;
+    display: none;
+  }
+
+  .show-main-container{
+    display: flex;
+  
+  }
+}

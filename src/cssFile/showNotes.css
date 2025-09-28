@@ -1,0 +1,104 @@
+
+.display-notes-container{
+    width: 100%;
+    min-height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    /* border:1px solid red; */
+}
+
+.note-container{
+    width: 95%;
+    height: fit-content;   
+    padding: 2px 10px;
+    background-color: white;
+    box-shadow: 0 4 4 0 rgba(0, 0, 0, 0.25);
+    border-radius: 9px;
+    display: flex;
+    gap:20px;
+    flex-direction: column;
+    /* border:1px solid red; */
+
+}
+
+.note-container:hover{
+  background-color: rgba(143, 143, 136, 0.37);
+}
+
+.date-container{
+    width:fit-content;
+    height: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #353535;
+   /* border:1px solid black; */
+   margin-left:70% ;
+   user-select: none;
+}
+
+.dot{
+  font-weight: bold;   
+  font-size: 15px;     
+  color: #353535;  
+  width: 20px;
+  height: 20px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.date-container > p{
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: normal;       
+    color: #353535;
+    /* border:5px solid rgb(0, 255, 0); */
+}
+
+.no-notes{
+   font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 25px;       
+    color: #201c1c;
+}
+
+.note-del-btn{
+  color:gray;
+}
+.note-del-btn:hover{
+  color: red;
+}
+
+.note-edit-btn{
+  color:gray;
+}
+
+.note-edit-btn:hover{
+  color: goldenrod;
+}
+
+
+@media (max-width: 360px) {
+  .display-notes-container {
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .note-container {
+    width: 328px;
+  }
+
+  .date-container {
+    min-width: fit-content;
+    height: 30px;
+    margin-left: 31%;
+  }
+
+}
